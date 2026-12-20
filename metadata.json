@@ -1,0 +1,6 @@
+{
+  "name": "Óptica Pro",
+  "description": "Aplicación de cámara profesional gratuita y sin anuncios con controles manuales completos, captura RAW/DNG, histograma RGB, cebra, LUTs, video 4K/8K, astrofotografía y pintura de luz.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
